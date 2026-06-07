@@ -1,0 +1,6 @@
+1. No exponer datos personales de los usuarios.
+2. Proteger las contraseñas y accesos.
+3. Usar conexiones seguras y cifradas.
+4. Registrar los accesos para detectar problemas.
+5. Limitar el acceso solo a personas autorizadas.
+

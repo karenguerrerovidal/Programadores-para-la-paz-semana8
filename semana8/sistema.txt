@@ -1,0 +1,17 @@
+Información de los comandos:
+
+Información de los comandos:
+
+• Comando `uname -a`:
+Muestra todos los detalles del sistema operativo: versión del kernel, nombre del equipo, arquitectura del procesador y fecha de compilación. En mi caso mostró:
+Linux localhost 5.10.237-android12-9-00014-gf82f7360927e-ab14119954 #1 SMP PREEMPT Wed Sep 17 09:13:52 UTC 2025 aarch64 Android
+
+• Comando `whoami`:
+Indica el nombre del usuario con el que estoy conectado. En mi caso es: u0_a389
+
+¿Por qué es útil esta información para administrar un servidor?
+Es muy importante porque:
+- Permite saber qué versión de Linux se está usando para instalar programas compatibles.
+- Confirma con qué usuario y permisos se está trabajando, para evitar errores o cambios no autorizados.
+- Ayuda a identificar fallos y actualizar el sistema de forma correcta y segura.
+

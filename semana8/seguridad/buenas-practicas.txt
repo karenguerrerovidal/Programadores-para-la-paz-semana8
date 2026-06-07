@@ -1,0 +1,4 @@
+1. Usar contraseñas seguras y únicas.
+2. No compartir datos ni credenciales con nadie.
+3. Mantener el sistema y programas actualizados.
+
